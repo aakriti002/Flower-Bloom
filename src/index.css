@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-cream text-ink font-sans; }
+h1,h2,h3 { @apply font-script text-rose; }
+h1 { @apply text-5xl mb-4; } h2 { @apply text-3xl mt-10 mb-4; } h3 { @apply text-2xl; }
+.card { @apply bg-white rounded-3xl shadow-sm p-5; }
+.field { @apply w-full rounded-xl border border-blush bg-white p-3; }
+.grid-cards { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-4; }
+.chip { @apply rounded-full border border-blush px-4 py-2 text-sm; }
+.on { @apply bg-rose text-white; }
